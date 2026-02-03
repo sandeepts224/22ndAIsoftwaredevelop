@@ -13,14 +13,6 @@ import {
   DialogTrigger,
   DialogFooter,
 } from '@/components/ui/dialog'
-import {
-  Table,
-  TableBody,
-  TableCell,
-  TableHead,
-  TableHeader,
-  TableRow,
-} from '@/components/ui/table'
 import { Plus, Edit, Trash2, MapPin, Building, DoorOpen } from 'lucide-react'
 import { useToast } from '@/components/ui/use-toast'
 

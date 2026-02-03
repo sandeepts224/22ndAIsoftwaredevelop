@@ -23,8 +23,6 @@ import {
   Legend
 } from 'recharts'
 
-const COLORS = ['#102a43', '#334e68', '#486581', '#627d98', '#829ab1', '#9fb3c8']
-
 export default function Dashboard() {
   const { data: dashboard, isLoading } = useQuery({
     queryKey: ['dashboard'],

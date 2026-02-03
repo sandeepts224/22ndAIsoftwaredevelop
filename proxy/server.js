@@ -5,11 +5,12 @@ const path = require('path');
 
 const app = express();
 const PORT = process.env.PORT || 3001;
+const BACKEND_URL = process.env.BACKEND_URL || 'http://localhost:5000';
 
 app.use(cors());
 
 app.use('/api', createProxyMiddleware({
-  target: 'http://localhost:5000',
+  target: BACKEND_URL,
   changeOrigin: true,
   onError: (err, req, res) => {
     console.error('Proxy Error:', err);
@@ -25,5 +26,5 @@ app.get('*', (req, res) => {
 
 app.listen(PORT, () => {
   console.log(`Proxy server running on http://localhost:${PORT}`);
-  console.log(`Proxying /api requests to http://localhost:5000`);
+  console.log(`Proxying /api requests to ${BACKEND_URL}`);
 });
