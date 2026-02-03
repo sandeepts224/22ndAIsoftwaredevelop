@@ -1,0 +1,25 @@
+# Node
+node_modules/
+
+# Vite/React build output
+dist/
+
+# .NET
+**/bin/
+**/obj/
+
+# SQLite
+**/*.db
+**/*.db-shm
+**/*.db-wal
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
